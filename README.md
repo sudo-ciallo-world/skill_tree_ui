@@ -1,11 +1,14 @@
+# Skill Tree UI
 
-  # 技能树节点设计
+English | [简体中文](README.zh-CN.md)
 
-  This is a code bundle for 技能树节点设计. The original project is available at https://www.figma.com/design/zWWSljlDeCEtyZwETcKEdz/%E6%8A%80%E8%83%BD%E6%A0%91%E8%8A%82%E7%82%B9%E8%AE%BE%E8%AE%A1.
+A skill tree like in a role-playing game, drawn in React and SVG. Each node is a habit or skill with a level, a progress ring and a state (locked, in progress, unlocked, mastered); lines show what unlocks what. Click a node to read its description.
 
-  ## Running the code
+This is a design study with fixed sample data. It was exported from [Figma Make](https://www.figma.com/design/zWWSljlDeCEtyZwETcKEdz/), and the labels are in Chinese.
 
-  Run `npm i` to install the dependencies.
+```bash
+npm install
+npm run dev
+```
 
-  Run `npm run dev` to start the development server.
-  
+The whole tree, including icons and layout, is in [`src/app/App.tsx`](src/app/App.tsx). Third-party parts are listed in [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
